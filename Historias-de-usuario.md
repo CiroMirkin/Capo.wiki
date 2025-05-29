@@ -6,12 +6,20 @@ Esta son las historias de usuario implementadas actualmente en Boar.
 * Como usuario, al entrar a Boar puedo leer una introducción a su funcionamiento.
   * La introducción solo aparecerá la primera vez que entre el usuario. 
 
+* Como usuario, puedo crearme una cuenta.
+	* Si previamente a la creación de la cuenta tengo un tablero con tareas o modificaciones este será guardado en mi cuenta, de lo contrario se guardara el tablero por defecto vacío.
+
+* Como usuario, puedo iniciar sesión.
+	* Si tengo un tablero con tareas o modificaciones antes de iniciar sesión (teniendo previamente una cuenta creada) el tablero local será remplazado por el tablero almacenado en mi cuenta de usuario mientras la sesión este iniciada, al cerrar sesión el tablero local se volverá a establecer.
+
 * Como usuario, puedo crear tareas.
   * Puede crear tareas solo en la primer columna.
   * Puede crear tareas dentro del limite del limite de tareas por columna.
   * No puede crear tareas vacías, deben tener una descripción.
   * La longitud de una tarea no debe exceder los 200 caracteres.
+
 * Como usuario, puedo eliminar las tareas que quiera.
+
 * Como usuario, puedo mover las tareas entre columnas.
   * Puede mover tareas solo si la columna tiene espacio. Las columnas tienen un limite de 10 tareas.
 
