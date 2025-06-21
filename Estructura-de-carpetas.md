@@ -23,6 +23,7 @@
             └── 📁Header
         └── 📁modules --------- Módulos principales e independientes.
             └── 📁board
+            └── 📁notes
             └── 📁columnList
             └── 📁taskList
                 └── 📁archive
