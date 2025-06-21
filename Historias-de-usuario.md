@@ -23,6 +23,12 @@ Esta son las historias de usuario implementadas actualmente en Boar.
 * Como usuario, puedo mover las tareas entre columnas.
   * Puede mover tareas solo si la columna tiene espacio. Las columnas tienen un limite de 10 tareas.
 
+## Notas
+
+* Como usuario, puedo escribir notas relacionadas con el tablero.
+  * Es una sola nota por tablero.
+  * La nota no puede sobrepasar los 1500 caracteres.
+
 ## Archivo
 
 * Como usuario, puedo archivar tareas.
