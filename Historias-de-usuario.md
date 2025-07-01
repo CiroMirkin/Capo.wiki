@@ -27,7 +27,7 @@ Esta son las historias de usuario implementadas actualmente en Boar.
 
 * Como usuario, puedo escribir notas relacionadas con el tablero.
   * Es una sola nota por tablero.
-  * La nota no puede sobrepasar los 1500 caracteres.
+  * La nota no puede sobrepasar los 3000 caracteres.
 
 ## Archivo
 
