@@ -29,6 +29,10 @@ Esta son las historias de usuario implementadas actualmente en Boar.
   * Es una sola nota por tablero.
   * La nota no puede sobrepasar los 3000 caracteres.
 
+* Como usuario, puedo archivar las notas.
+* Como usuario, puedo ver las notas archivadas.
+  * Una lista con todas las notas que se han archivado y su respectiva fecha de archivado.
+
 ## Archivo
 
 * Como usuario, puedo archivar tareas.
