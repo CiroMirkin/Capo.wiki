@@ -6,6 +6,8 @@ Esta son las historias de usuario implementadas actualmente en Boar.
 * Como usuario, al entrar a Boar puedo leer una introducción a su funcionamiento.
   * La introducción solo aparecerá la primera vez que entre el usuario. 
 
+* Como usuario, debo poder visualizar el tablero de dos formas: verticalmente y horizontalmente.
+
 * Como usuario, puedo crearme una cuenta.
 	* Si previamente a la creación de la cuenta tengo un tablero con tareas o modificaciones este será guardado en mi cuenta, de lo contrario se guardara el tablero por defecto vacío.
 
