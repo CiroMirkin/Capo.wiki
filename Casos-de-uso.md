@@ -25,6 +25,14 @@ Esta son las historias de usuario implementadas actualmente en Boar.
 * Como usuario, puedo mover las tareas entre columnas.
   * Puede mover tareas solo si la columna tiene espacio. Las columnas tienen un limite de 10 tareas.
 
+### Etiquetas
+
+* Como usuario, puedo habilitar y deshabilitar el uso de un grupo de etiquetas.
+
+* Como usuario, puedo agregar etiquetas a una tarea al momento de crearla.
+  * No hay limite en la cantidad de etiquetas que puedo agregar a una tarea.
+  * Solo puedo usar las etiquetas dentro del grupo que esta habilitado.
+
 ## Notas
 
 * Como usuario, puedo escribir notas relacionadas con el tablero.
