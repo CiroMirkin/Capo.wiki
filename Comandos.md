@@ -25,6 +25,8 @@ Para correr el linter:
 ```bash
 npm run lint
 ```
+> [!NOTE]
+> ESLint se ejecuta automáticamente antes de realizar un _commit_.
 
 Si se realizan cambios en la configuración de eslint, asi se puede verificar que no haya conflictos entre eslint y prettier:  
 
@@ -39,8 +41,11 @@ Para darle formato a todo el código:
 ```bash 
 npm run format 
 ```   
+> [!NOTE]
+> Prettier se ejecuta automáticamente antes de realizar un _commit_.
 
-Si se realizan cambios en la configuración de prettier, asi se puede verificar que no haya conflictos entre eslint y prettier:  
+
+Si se realizan cambios en la configuración de Prettier, asi se puede verificar que no haya conflictos entre eslint y prettier:  
 
 ```bash 
 npx eslint-config-prettier ./src/main.tsx 
@@ -51,7 +56,7 @@ npx eslint-config-prettier ./src/main.tsx
 Para correr todas las pruebas por consola: 
 
 ```bash
-npm test
+npm test:watch
 ```
 
 Para correr solo las pruebas de un archivo:
@@ -74,3 +79,6 @@ npm run test-ui
 ```
 
 El comando `npm run test-ui` creara un **sitio local** donde poder ver el estado de las pruebas en: [http://localhost:51204/__vitest__/#/](http://localhost:51204/__vitest__/#/).
+
+> [!NOTE]
+> Las pruebas se ejecutan automáticamente antes de realizar un _push_.
