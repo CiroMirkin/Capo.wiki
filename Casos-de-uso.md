@@ -14,8 +14,8 @@ Esta son las historias de usuario implementadas actualmente en Boar.
   * Puede crear tareas solo en la primer columna.
   * Puede crear tareas dentro del limite del limite de tareas por columna.
   * No puede crear tareas vacías, deben tener una descripción.
-  * La tarea se posiciona segun la prioridad de su etiqueta (1 es la mayor prioridad). 
   * La longitud de una tarea no debe exceder los 200 caracteres.
+  * La tarea se posiciona según la prioridad de su etiqueta, si no contiene una etiqueta se agrega al final. 
 
 * Como usuario, puedo eliminar las tareas que quiera.
 
