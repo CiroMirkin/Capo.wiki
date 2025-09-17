@@ -14,6 +14,7 @@ Esta son las historias de usuario implementadas actualmente en Boar.
   * Puede crear tareas solo en la primer columna.
   * Puede crear tareas dentro del limite del limite de tareas por columna.
   * No puede crear tareas vacías, deben tener una descripción.
+  * La tarea se posiciona segun la prioridad de su etiqueta (1 es la mayor prioridad). 
   * La longitud de una tarea no debe exceder los 200 caracteres.
 
 * Como usuario, puedo eliminar las tareas que quiera.
@@ -34,10 +35,13 @@ Esta son las historias de usuario implementadas actualmente en Boar.
 
 ### Etiquetas
 
+* Al iniciar sesión como usuario, el grupo de etiquetas habilitado se guarda en mi cuenta.
+
 * Como usuario, puedo habilitar y deshabilitar el uso de un grupo de etiquetas.
 
 * Como usuario, puedo agregar etiquetas a una tarea al momento de crearla.
   * No hay limite en la cantidad de etiquetas que puedo agregar a una tarea.
+  * Cada etiqueta consta de un número de prioridad (1 es el mas alto), esta prioridad permite ordenar las tareas.
   * Solo puedo usar las etiquetas dentro del grupo que esta habilitado.
 
 ## Notas
