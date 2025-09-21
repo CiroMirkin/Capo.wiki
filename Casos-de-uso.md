@@ -19,6 +19,9 @@ Esta son las historias de usuario implementadas actualmente en Boar.
 
 * Como usuario, puedo eliminar las tareas que quiera.
 
+* Como usuario, puedo agregar una nota o comentarios (Un texto corto) a cada tarea ya creada.
+  * La nota tiene no debe exceder los 5000 caracteres.
+
 * Como usuario, puedo mover las tareas entre columnas.
   * Puede mover tareas solo si la columna tiene espacio. Las columnas tienen un limite de 10 tareas.
 
