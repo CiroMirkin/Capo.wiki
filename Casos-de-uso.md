@@ -1,11 +1,11 @@
 Boar es una herramienta visual para gestionar tareas de forma sencilla y efectiva diseñado para mantener tu trabajo claro, priorizado y accesible.
 
-* Tablero flexible: Visualízalo vertical u horizontalmente, con notas adjuntas, y personaliza su nombre.
-* Tareas organizadas: Crea, mueve y prioriza tareas con etiquetas, añade notas y elimina lo que ya no necesites.
-* Recordatorios automáticos: Recibe alertas cuando las tareas lleguen a columnas clave.
-* Etiquetas y prioridades: Ordena tareas por importancia y usa grupos de etiquetas personalizables.
-* Notas y archivo: Guarda una nota por tablero, archiva tareas diarias (hasta 30 por día) y exporta el historial en PDF.
-* Columnas adaptables: Crea, renombra o elimina columnas (máximo 6, mínimo 2).
+* **Tablero flexible**: Visualízalo vertical u horizontalmente, con notas adjuntas, y personaliza su nombre.
+* **Tareas organizadas**: Crea, mueve y prioriza tareas con etiquetas, añade notas y elimina lo que ya no necesites.
+* **Recordatorios automáticos**: Recibe alertas cuando las tareas lleguen a columnas clave.
+* **Etiquetas y prioridades**: Ordena tareas por importancia y usa grupos de etiquetas personalizables.
+* **Notas y archivo**: Guarda una nota por tablero, archiva tareas diarias (hasta 30 por día) y exporta el historial en PDF.
+* **Columnas adaptables**: Crea, renombra o elimina columnas (máximo 6, mínimo 2).
 
 Detalle de las historias de usuario implementadas actualmente:
 
