@@ -89,6 +89,11 @@ Detalle de las historias de usuario implementadas actualmente:
   * Puede ver las tareas archivadas.
   * El archivo es una lista con las tareas archivadas y la fecha en que se archivaron.
 
+* Como usuario, puedo ver un registro de los cambios de estado de una tarea.
+   * Puedo ver fecha y hora en que cada tarea se creo y cambio de columna.
+   * Puedo ver fecha y hora en que cada tarea se archivo o regreso al tablero.
+
 * Como usuario, puedo exportar el archivo.
-  * Se exportara en formato PDF.
+  * Se puede exportar el formato entre PDF y JSON.
+
 
