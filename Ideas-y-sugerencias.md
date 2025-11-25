@@ -9,6 +9,7 @@
 
 * [ ] vista del tablero en modo calendario.
 * [ ] Agregar resaltado de color a las notas
+* [ ] Colorear el código dentro de las notas.
 
 ----
 
@@ -20,6 +21,7 @@
 ----
 
 * [ ] Mostrar el _TimeLine_ de una tarea estando dentro del tablero (agregar botón y modal)
+* [X] Mostrar el recorrido de una tarea (TimeLine) luego de archivarla (Fecha y hora en la que ingreso a una columna)
 * [ ] Referencias o agrupar o relacionar tareas (Puede llamarse "Etiqueta única" la cual se crea y asigna a otras tareas)
 * [ ] permitir al usuario crear tags (Definen grupos o categorías)
 * [ ] Fecha limite para las tareas
@@ -28,6 +30,7 @@
 
 * [ ] Crear una visualización del tema de color (mini tablero)
 * [ ] Importar datos en formato JSON
+* [X] Exportar el archivo en formato JSON
 * [ ] Crear un botón en el panel de ajustes que permita eliminar toda la info del tablero
 
 
