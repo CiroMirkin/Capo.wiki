@@ -64,7 +64,6 @@ Para correr solo las pruebas de un archivo:
 ```bash
 npm test addTask.test.ts
 ```
-o
 ```bash
 npm test src/useCase/addTask.test.ts
 ```
