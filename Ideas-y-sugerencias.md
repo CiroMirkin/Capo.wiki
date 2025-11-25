@@ -2,27 +2,27 @@
 
 * Poder ocultar o minimizar una columna o hacer foco en una columna
 * Poder cambiar el ancho de las columnas (poder redimencionarlas como a una ventana)
+* Permitir ordenar columnas
+* mostrar la cantidad de tareas en cada columna
 
 ----
 
-* Mostrar el timeLine de una tarea estando dentro del tablero (agregar boton y modal)
 * vista del tablero en modo calendario.
-* Permitir ordenar columnas
-* mostrar la cantidad de tareas en cada columna
+* permitir al usuario crear tags (Definen grupos o categorías)
+* Agregar resaltado de color a las notas
 
 ----
 
 * Registro de jornada para permitir un recuento y registro de horas
 * Resumen de actividad corte GitHub
 * Definir horarios de trabajo
+* Recordatorio de descanso cada x cantidad de tiempo
 
 ----
 
+* Mostrar el timeLine de una tarea estando dentro del tablero (agregar boton y modal)
 * Referencias o agrupar o relacionar tareas
-* Recordatorio de descanso cada x cantidad de tiempo
 * Fecha limite para las tareas
-* permitir al usuario crear tags (Definen grupos o categorías)
-* Agregar resaltado de color a las notas
 
 ----
 
