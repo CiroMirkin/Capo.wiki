@@ -33,6 +33,10 @@
 
 ## Características Implementadas
 
-
+* [X] Poder escribir "Notas" dentro del tablero.
+* [X] Poder archivar las notas del tablero.
+* [X] Agregar etiquetas a las tareas.
+* [X] Ordenar las tareas automáticamente según la prioridad de las tareas.
+* [X] Poder escribir notas relacionadas y especificas de una tarea.
 * [X] Exportar el archivo en formato JSON.
 * [X] Mostrar el recorrido de una tarea (TimeLine) luego de archivarla (Fecha y hora en la que ingreso a una columna)
