@@ -14,6 +14,7 @@
 ----
 
 * [ ] Registro de jornada para permitir un recuento y registro de horas
+* [ ] Poder seleccionar dos registros de tiempo y ver la suma de sus tiempos totales
 * [ ] Resumen de actividad corte GitHub
 * [ ] Definir horarios de trabajo
 * [ ] Recordatorio de descanso cada x cantidad de tiempo
