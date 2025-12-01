@@ -25,7 +25,6 @@ CREATE TABLE public.boards (
   id uuid NOT NULL DEFAULT uuid_generate_v4(),
   created_at timestamp with time zone DEFAULT now(),
   name text NOT NULL DEFAULT 'Boar'::text,
-  column_list jsonb NOT NULL DEFAULT '[]'::jsonb,
   task_list_in_each_column jsonb NOT NULL DEFAULT '{}'::jsonb,
   user_id uuid NOT NULL DEFAULT auth.uid(),
   CONSTRAINT boards_pkey PRIMARY KEY (id),
