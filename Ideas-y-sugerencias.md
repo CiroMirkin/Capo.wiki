@@ -28,12 +28,12 @@
 
 ----
 
-* [ ] Crear una visualización del tema de color (mini tablero)
 * [ ] Importar datos en formato JSON
 * [ ] Crear un botón en el panel de ajustes que permita eliminar toda la info del tablero
 
 ## Características Implementadas
 
+* [X] Crear una visualización del tema de color (mini tablero)
 * [X] Poder escribir "Notas" dentro del tablero.
 * [X] Poder archivar las notas del tablero.
 * [X] Agregar etiquetas a las tareas.
