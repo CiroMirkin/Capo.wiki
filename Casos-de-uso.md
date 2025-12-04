@@ -96,4 +96,16 @@ Detalle de las historias de usuario implementadas actualmente:
 * Como usuario, puedo exportar el archivo.
   * Se puede exportar el formato entre PDF y JSON.
 
+## Registro de uso
+
+* Como usuario, puedo visualizar el tiempo de uso actual del tablero.
+  * Formato `HH:MM:SS`.
+  * El registro de tiempo se pausa al cerrar la pestaña.
+  * El registro de tiempo se actualiza cada 1 minuto.
+
+* El tiempo de uso es diario y se divide en sesiones.
+  * Para que se cree una nueva sesión deben haber pasado 25 minutos desde la última sesión.
+  * Cada sesión tiene una hora de inicio y una hora de finalización.
+  * Cada sesión tiene una duración expresada en `HH:MM:SS`.
+
 
