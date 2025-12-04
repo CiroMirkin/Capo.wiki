@@ -13,7 +13,6 @@
 
 ----
 
-* [ ] Registro de jornada para permitir un recuento y registro de horas
 * [ ] Poder seleccionar dos registros de tiempo y ver la suma de sus tiempos totales
 * [ ] Resumen de actividad corte GitHub
 * [ ] Definir horarios de trabajo
@@ -33,7 +32,8 @@
 
 ## Características Implementadas
 
-* [X] Crear una visualización del tema de color (mini tablero)
+* [X] Registro de jornada para permitir un recuento y registro de horas (Registro de uso).
+* [X] Crear una visualización del tema de color (mini tablero).
 * [X] Poder escribir "Notas" dentro del tablero.
 * [X] Poder archivar las notas del tablero.
 * [X] Agregar etiquetas a las tareas.
