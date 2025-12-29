@@ -1,5 +1,9 @@
 ## Posibles Características:
 
+* [ ] Utilizar un SideBar en PC y un Dropdown en la versión Movile.
+
+---
+
 * [ ] Poder ocultar o minimizar una columna o hacer foco en una columna
 * [ ] Poder cambiar el ancho de las columnas (poder redimencionarlas como a una ventana)
 * [ ] Permitir ordenar columnas
