@@ -16,6 +16,12 @@ Detalle de las historias de usuario implementadas actualmente:
 * Como usuario, puedo cambiar el nombre del tablero.
   * El nombre del tablero no puede sobrepasar los 30 caracteres.
 
+* Como usuario registrado, puedo tener varios tableros independientes.
+   * 5 tableros por usuario.
+   * Es obligatorio que cada tablero tenga un nombre, el nombre debe tener mas de 2 caracteres y menos de 15.
+
+* Como usuario registrado, puedo eliminar mis tableros.
+
 ## Tareas
 
 * Como usuario, puedo crear tareas.
