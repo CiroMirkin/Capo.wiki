@@ -32,14 +32,14 @@
 ----
 
 * [ ] Importar datos en formato JSON
-* [ ] Crear un botón en el panel de ajustes que permita eliminar toda la info del tablero
-* [ ] Poder tener varios tablero.
-   * 5 tableros por usuario.
-   * Es obligatorio que tengan un nombre (mayor a 2 y menor que 15)
-   * Los tablero pueden eliminase.
+
 
 ## Características Implementadas
 
+* [X] Poder tener varios tablero.
+   * 5 tableros por usuario.
+   * Es obligatorio que tengan un nombre (mayor a 2 y menor que 15)
+   * Los tablero pueden eliminase.
 * [X] Registro de jornada para permitir un recuento y registro de horas (Registro de uso).
 * [X] Crear una visualización del tema de color (mini tablero).
 * [X] Poder escribir "Notas" dentro del tablero.
