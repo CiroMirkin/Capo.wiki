@@ -1,8 +1,12 @@
 ## 2025
 
-Este año el proyecto creció en tamaño y mejoro su calidad. Se termino de implementar una Screaming Architecture, se mejoro la eficiencia en la gestión del estado migrando de `Redux` hacia `Zustand` en conjunto con `Tank Query`. 
+Este año el proyecto creció en tamaño y mejoro su calidad. 
 
-Se implemento `Supabase` aplicando el patrón Repository y Factory para permitir almacenamiento local y en el servidor según el estado de sesión del usuario.
+Se termino de implementar una **Screaming Architecture**, permitiendo que la estructura de carpetas no gritara "React", sino **"Gestión de Tableros"**. Ademas las reglas de negocio (User Stories) se desacoplaron completamente de la infraestructura de UI.
+
+Se mejoro la eficiencia en la gestión del estado migrando de `Redux` hacia `Zustand` en conjunto con `Tank Query`. Luego de eliminar el código boilerplate innecesario de Redux se implemento Zustand, el cual permite un estado global atómico y ligero, mientras que TanStack Query gestiona la asincronía y el caché de servidor de forma declarativa, reduciendo errores de sincronización con Supabase. _Todo de forma progresiva._
+
+Se implemento una capa de abstracción para el acceso a datos, permitiendo que la app funcione en modo "Invitado" (LocalStorage) o "Registrado" (Supabase) de forma transparente. Si la API falla o el usuario no tiene cuenta, el sistema no se detiene. Esto se logro aplicando el patrón Repository y Factory para permitir almacenamiento local y en el servidor según el estado de sesión del usuario.
 
 Se agregaron pruebas E2E con Playwright luego de probar con Cypress.
 
