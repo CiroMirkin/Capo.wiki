@@ -18,6 +18,7 @@
 ----
 
 * [ ] Poder seleccionar dos registros de tiempo y ver la suma de sus tiempos totales
+* [ ] Poder realizar un cotización en base a las horas registradas (Todas las horas y las seleccionadas)
 * [ ] Resumen de actividad corte GitHub
 * [ ] Definir horarios de trabajo
 * [ ] Recordatorio de descanso cada x cantidad de tiempo
