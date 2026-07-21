@@ -36,26 +36,143 @@ CREATE TABLE public.archive (
 
 ## Políticas RLS
 
-Para la tabla `boards` las cuatro políticas siguen la misma estructura. 
-
 ```SQL
-alter policy "Los usuarios pueden crear sus propios tableros"
+alter table public.boards enable row level security;
+alter table public.archive enable row level security;
+alter table public.board_accessories enable row level security;
+
+create policy "Los usuarios pueden ver sus propios tableros"
 on "public"."boards"
-to public
-using (
- (auth.uid() = user_id)
-);
-```
+for select
+to authenticated
+using (auth.uid() = user_id);
 
-Y para las tablas `archive` y `board_accessories` se hace una validación relacionada a la tabla `boards`:
+create policy "Los usuarios pueden crear sus propios tableros"
+on "public"."boards"
+for insert
+to authenticated
+with check (auth.uid() = user_id);
 
-```sql
-alter policy "Los usuarios pueden crear su propio archivo"
+create policy "Los usuarios pueden actualizar sus propios tableros"
+on "public"."boards"
+for update
+to authenticated
+using (auth.uid() = user_id)
+with check (auth.uid() = user_id);
+
+create policy "Los usuarios pueden eliminar sus propios tableros"
+on "public"."boards"
+for delete
+to authenticated
+using (auth.uid() = user_id);
+
+create policy "Los usuarios pueden ver su propio archivo"
 on "public"."archive"
+for select
 to authenticated
 using (
-  (EXISTS ( SELECT 1
-   FROM boards
-   WHERE ((boards.id = archive.board_id) AND (boards.user_id = auth.uid()))))
+  exists (
+    select 1 from boards
+    where boards.id = archive.board_id
+      and boards.user_id = auth.uid()
+  )
+);
+
+create policy "Los usuarios pueden crear su propio archivo"
+on "public"."archive"
+for insert
+to authenticated
+with check (
+  exists (
+    select 1 from boards
+    where boards.id = archive.board_id
+      and boards.user_id = auth.uid()
+  )
+);
+
+create policy "Los usuarios pueden actualizar su propio archivo"
+on "public"."archive"
+for update
+to authenticated
+using (
+  exists (
+    select 1 from boards
+    where boards.id = archive.board_id
+      and boards.user_id = auth.uid()
+  )
+)
+with check (
+  exists (
+    select 1 from boards
+    where boards.id = archive.board_id
+      and boards.user_id = auth.uid()
+  )
+);
+
+create policy "Los usuarios pueden eliminar su propio archivo"
+on "public"."archive"
+for delete
+to authenticated
+using (
+  exists (
+    select 1 from boards
+    where boards.id = archive.board_id
+      and boards.user_id = auth.uid()
+  )
+);
+
+create policy "Los usuarios pueden ver sus propios accesorios"
+on "public"."board_accessories"
+for select
+to authenticated
+using (
+  exists (
+    select 1 from boards
+    where boards.id = board_accessories.id
+      and boards.user_id = auth.uid()
+  )
+);
+
+create policy "Los usuarios pueden crear sus propios accesorios"
+on "public"."board_accessories"
+for insert
+to authenticated
+with check (
+  exists (
+    select 1 from boards
+    where boards.id = board_accessories.id
+      and boards.user_id = auth.uid()
+  )
+);
+
+create policy "Los usuarios pueden actualizar sus propios accesorios"
+on "public"."board_accessories"
+for update
+to authenticated
+using (
+  exists (
+    select 1 from boards
+    where boards.id = board_accessories.id
+      and boards.user_id = auth.uid()
+  )
+)
+with check (
+  exists (
+    select 1 from boards
+    where boards.id = board_accessories.id
+      and boards.user_id = auth.uid()
+  )
+);
+
+create policy "Los usuarios pueden eliminar sus propios accesorios"
+on "public"."board_accessories"
+for delete
+to authenticated
+using (
+  exists (
+    select 1 from boards
+    where boards.id = board_accessories.id
+      and boards.user_id = auth.uid()
+  )
 );
 ```
