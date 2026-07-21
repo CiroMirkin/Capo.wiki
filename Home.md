@@ -13,7 +13,7 @@ Boar es una es una aplicación web desarrollada con React para organizar tareas 
 * [Vitest](https://vitest.dev/)
 * [Jest](https://jestjs.io/)
 
-Alpha: [https://cm-boar.netlify.app/](https://cm-boar.netlify.app/)
+App: [https://cm-boar.netlify.app/](https://cm-boar.netlify.app/)
 
 ## Características
 
