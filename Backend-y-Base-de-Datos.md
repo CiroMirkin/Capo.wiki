@@ -1,4 +1,6 @@
 
+`Supabase`
+
 Estructura de la Base de Datos.
 
 <img width="816" height="450" alt="Captura desde 2025-12-18 21-25-13" src="https://github.com/user-attachments/assets/5bba1316-fae2-4adb-bfc3-d2e1ca241796" />
