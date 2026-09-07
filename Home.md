@@ -2,18 +2,7 @@
 
 Boar es una es una aplicación web desarrollada con React para organizar tareas que puede adaptarse a la forma de trabajo del usuario mejorando su rendimiento a travéz de un tablero de tareas, un panel de configuración y un archivo para guardar las tareas terminadas.
 
-:dart: **Documentación de las tecnologías principales utilizadas:**
-
-* [TypeScript](https://www.typescriptlang.org/)
-* [React 18](https://es.react.dev/)
-* [i18next](https://www.i18next.com/)
-* [Tailwind CSS](https://tailwindcss.com/)
-* [Shadcn/ui](https://ui.shadcn.com/)
-* [Vite](https://vitejs.dev/)
-* [Vitest](https://vitest.dev/)
-* [Jest](https://jestjs.io/)
-
-App: [https://cm-boar.netlify.app/](https://cm-boar.netlify.app/)
+App: [https://cappo.vercel.app/](cappo.vercel.app)
 
 ## Características
 
