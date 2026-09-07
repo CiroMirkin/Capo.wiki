@@ -1,6 +1,6 @@
-## ⚡ ¿Que es Boar?
+## ⚡ ¿Que es Capo?
 
-Boar es una es una aplicación web desarrollada con React para organizar tareas que puede adaptarse a la forma de trabajo del usuario mejorando su rendimiento a travéz de un tablero de tareas, un panel de configuración y un archivo para guardar las tareas terminadas.
+Capo es una es una aplicación web desarrollada con React para organizar tareas que puede adaptarse a la forma de trabajo del usuario mejorando su rendimiento a travéz de un tablero de tareas, un panel de configuración y un archivo para guardar las tareas terminadas.
 
 App: [https://cappo.vercel.app/](cappo.vercel.app)
 
