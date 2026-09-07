@@ -1,3 +1,7 @@
+## 2026
+
+Se migro desde React y Supabase hacia Next y Prisma sin perdidad de datos y mejorando la aquitectura.
+
 ## 2025
 
 Este año el proyecto creció en tamaño y mejoro su calidad. 
