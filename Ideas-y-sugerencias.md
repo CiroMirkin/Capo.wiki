@@ -1,9 +1,5 @@
 ## Posibles Características:
 
-* [ ] Utilizar un SideBar en PC y un Dropdown en la versión Movile.
-
----
-
 * [ ] Poder ocultar o minimizar una columna o hacer foco en una columna
 * [ ] Poder cambiar el ancho de las columnas (poder redimencionarlas como a una ventana)
 * [ ] Permitir ordenar columnas
@@ -13,13 +9,11 @@
 
 * [ ] vista del tablero en modo calendario.
 * [ ] Agregar resaltado de color a las notas
-* [ ] Colorear el código dentro de las notas.
 
 ----
 
 * [ ] Poder seleccionar dos registros de tiempo y ver la suma de sus tiempos totales
 * [ ] Poder realizar un cotización en base a las horas registradas (Todas las horas y las seleccionadas)
-* [ ] Resumen de actividad corte GitHub
 * [ ] Definir horarios de trabajo
 * [ ] Recordatorio de descanso cada x cantidad de tiempo
 
@@ -27,8 +21,6 @@
 
 * [ ] Mostrar el _TimeLine_ de una tarea estando dentro del tablero (agregar botón y modal)
 * [ ] Referencias o agrupar o relacionar tareas (Puede llamarse "Etiqueta única" la cual se crea y asigna a otras tareas)
-* [ ] permitir al usuario crear tags (Definen grupos o categorías)
-* [ ] Fecha limite para las tareas
 
 ----
 
@@ -50,3 +42,9 @@
 * [X] Poder escribir notas relacionadas y especificas de una tarea.
 * [X] Exportar el archivo en formato JSON.
 * [X] Mostrar el recorrido de una tarea (TimeLine) luego de archivarla (Fecha y hora en la que ingreso a una columna)
+
+* [x] permitir al usuario crear tags (Definen grupos o categorías)
+* [x] Fecha limite para las tareas
+* [x] Resumen de actividad corte GitHub
+* [x] Colorear el código dentro de las notas.
+* [x] Utilizar un SideBar en PC y un Dropdown en la versión Movile.
